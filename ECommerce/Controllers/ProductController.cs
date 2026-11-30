@@ -32,7 +32,7 @@ namespace ECommerce.Controllers
         }
         public ContentResult Content()
         {
-            return Content("<h1> Hello from Content Result </h1>","text/html");
+            return Content("<h1> Hello from Content Result </h1>", "text/html");
         }
         public RedirectResult RedirectFacebook()
         {
